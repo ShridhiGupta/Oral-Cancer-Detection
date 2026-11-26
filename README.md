@@ -191,11 +191,3 @@ This application is for educational and research purposes only. It should not be
 For questions, suggestions, or collaborations:
 - Email: guptashridhi11@gmail.com
 - GitHub: ShridhiGupta
-
-## Acknowledgments
-
-- PyTorch team for the deep learning framework
-- Flask developers for the web framework
-- Medical professionals who contributed to dataset curation
-- Open-source community for various libraries and tools
-
